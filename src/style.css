@@ -1,0 +1,85 @@
+
+.playfair-display-uniquifier {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.Navbar{
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+
+}
+.Navbar h1{
+    font-weight:bolder;
+    font-size: 60px;
+}
+.overlay{
+    background-color: #8C8C8C;
+    position: fixed;
+    top: 0%;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+}
+
+.card__container{
+    width: 100%;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    cursor: pointer;
+}
+.card__container p{
+    color: green;
+    font-weight: bolder;
+    font-size: 20px;
+
+}
+.card__size{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.card{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+   
+}
+.card__child{
+    flex-basis: 17%;
+    margin: 20px;
+    flex-grow: 1;
+}
+.card__container:hover{
+    color: red;
+    transition: 0.3s;
+}
+@media screen and (max-width:1024px) {
+    .card__child{
+         flex-basis: 28%;   
+
+    }
+    
+    
+}
+@media screen and (max-width:481px) {
+    .card__child{
+        flex-basis: 47%; 
+
+    }  
+   
+}
